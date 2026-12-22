@@ -1,8 +1,8 @@
 ---
-title: "Core allocations in queueing games with an endogenous number of machines"
+title: "Stable Cost Allocations of Queueing Games with Endogenous Capacity"
 collection: publications
 category: working_papers
 date: 2026-10-19
-authors: 'with <a href="https://sites.google.com/view/ldliu/home">Lindong Liu</a> (corresponding author) and <a href="https://bs.ustc.edu.cn/english/profile-2747.html">Chengcheng Yu</a>, <em>Submitted; manuscript available upon request</em>'
+authors: 'Junzhe Zhao, <a href="https://bs.ustc.edu.cn/english/profile-2747.html">Chengcheng Yu</a>, and <a href="https://sites.google.com/view/ldliu/home">Lindong Liu</a><sup>*</sup>, <em>Submitted; manuscript available upon request</em>'
 details:
 ---
